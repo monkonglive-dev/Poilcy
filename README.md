@@ -15,7 +15,7 @@ Non-Personal Information: Non-Personal Information is primarily used to analyze 
 Sharing of Your Information: We do not sell, trade, or rent your Personal Information to third parties. We may share non-personal information with our affiliates, service providers, and business partners for the purposes outlined in this Privacy Policy.
 
 Data Security: We take appropriate measures to protect your information from unauthorized access, alteration, or destruction. However, while we strive to protect your Personal Information, we cannot guarantee its absolute security due to the inherent risks of data transmission over the internet or electronic storage.
-User Data Deletion: If you would like to delete your collected personal data from our systems, you can do so by contacting us at vynesgithuv@gmail.com We will process your request and delete your data within a reasonable timeframe. Please note that certain data may be retained for legal or legitimate business purposes.
+User Data Deletion: If you would like to delete your collected personal data from our systems, you can do so by contacting us at monkonginc@yahoo.com We will process your request and delete your data within a reasonable timeframe. Please note that certain data may be retained for legal or legitimate business purposes.
 
 Third-Party Services: The Game may include links to third-party websites or services, each with their own privacy policies. We are not responsible for the privacy practices of these third-party sites and encourage you to review their policies before providing any information.
 
